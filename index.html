@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The terms for using RoleReady and subscribing to Skill Passport on iOS.">
+  <title>Terms of Service | RoleReady</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f2effe;
+      --ink: #1b173c;
+      --muted: #565276;
+      --purple: #573ff0;
+      --deep: #3725a9;
+      --line: #e6dffa;
+      --white: #fdfcff;
+      --yellow: #ffc631;
+      --sky: #67cff6;
+      --mint: #4adbb1;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 1rem/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    a { color: #402cbb; text-underline-offset: .2em; overflow-wrap: anywhere; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid #1b173c; outline-offset: 4px; }
+    .wrap { width: min(100% - 2rem, 56rem); margin-inline: auto; }
+    header { padding: 1.4rem 0 1rem; }
+    .brand { display: inline-flex; align-items: center; gap: .85rem; font-size: 1.45rem; font-weight: 820; letter-spacing: -.035em; text-decoration: none; color: var(--ink); }
+    .brand strong { color: var(--purple); }
+    .mark {
+      display: grid; place-items: center; width: 2.9rem; aspect-ratio: 1;
+      border-radius: .95rem; border: 1px solid #8d7dff; background: var(--purple);
+      box-shadow: 0 4px 0 var(--deep), 0 9px 18px #25165c25;
+    }
+    .mark::after {
+      content: ""; width: 1.25rem; aspect-ratio: 1; border: .26rem solid white;
+      border-right-color: var(--yellow); border-radius: 50%; transform: rotate(-8deg);
+    }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem; }
+    header .wrap { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    nav a { display: inline-flex; justify-content: center; align-items: center; min-height: 44px; padding: .38rem .82rem; border-radius: .85rem; color: var(--ink); text-decoration: none; font-weight: 720; }
+    nav a:hover { background: #e9e2ff; }
+    nav a[aria-current="page"] { color: #fff; background: var(--purple); box-shadow: 0 3px 0 var(--deep); }
+    .hero {
+      background: var(--purple); color: #fff; border: 1px solid #8d7dff;
+      border-radius: 1.65rem; padding: clamp(1.4rem, 5vw, 2.75rem);
+      box-shadow: 0 7px 0 var(--deep), 0 19px 34px -15px #34217c78;
+      margin: .55rem 0 1.75rem;
+    }
+    h1, h2 { line-height: 1.15; letter-spacing: -.035em; text-wrap: balance; }
+    h1 { font-size: clamp(2.25rem, 6vw, 3.65rem); margin: 0 0 .55rem; }
+    h2 { font-size: clamp(1.22rem, 2.6vw, 1.48rem); margin: 0 0 .65rem; }
+    p { margin: 0 0 .7rem; }
+    p:last-child, ul:last-child, ol:last-child { margin-bottom: 0; }
+    .hero p { max-width: 54ch; }
+    .hero a:not(.button) { color: white; }
+    .updated { font-size: .91rem; margin-top: .85rem; font-weight: 650; }
+    .stack { display: grid; gap: 1.1rem; }
+    .card {
+      border-radius: 1.3rem; padding: clamp(1.1rem, 4vw, 1.6rem);
+      border: 1px solid var(--line); background: var(--white);
+      box-shadow: 0 5px 0 #bfb5e2, 0 14px 25px -17px #30245872;
+    }
+    .card p, .card li { color: var(--muted); }
+    .card strong { color: var(--ink); }
+    .card.sky { background: var(--sky); border-color: #9ae3fc; box-shadow: 0 5px 0 #1a86b5; }
+    .card.mint { background: var(--mint); border-color: #96f0d8; box-shadow: 0 5px 0 #14876d; }
+    .card.sky p, .card.mint p { color: var(--ink); }
+    ul, ol { padding-inline-start: 1.35rem; }
+    li + li { margin-top: .38rem; }
+    .button {
+      display: inline-flex; align-items: center; justify-content: center; gap: .65rem;
+      min-height: 48px; padding: .52rem 1.12rem; border-radius: .85rem;
+      background: var(--yellow); color: var(--ink); border: 1px solid #ffdc7a;
+      box-shadow: 0 4px 0 #ba8600; font-weight: 780; text-decoration: none;
+    }
+    .button:active { transform: translateY(3px); box-shadow: 0 1px 0 #ba8600; }
+    .hero .button { margin: .4rem 0 .3rem; }
+    footer { padding: 1.7rem 0 2rem; color: var(--muted); font-size: .92rem; }
+    footer .wrap { display: flex; flex-wrap: wrap; gap: .4rem 1rem; align-items: center; justify-content: space-between; }
+    footer nav a { font-weight: 650; }
+    @media (max-width: 540px) {
+      header .wrap { align-items: flex-start; flex-direction: column; gap: .85rem; }
+      header nav { width: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      header nav a { padding-inline: .25rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="https://zehnai.org/roleready"><span class="mark" aria-hidden="true"></span><span>Role<strong>Ready</strong></span></a>
+      <nav aria-label="Page navigation">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html" aria-current="page">Terms</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <h1>Terms of Service</h1>
+      <p>The terms for using RoleReady and subscribing to Skill Passport on iOS.</p>
+      <p class="updated">Last updated <time datetime="2026-12-10">December 10, 2026</time></p>
+    </section>
+    <div class="stack">
+      <section class="card">
+        <h2>Your account and content</h2>
+        <p>By using RoleReady, you agree to these terms. Keep your account information accurate and your sign-in details secure. Use the service lawfully and only upload content you have permission to share.</p>
+        <p>You keep ownership of the content you submit. You allow RoleReady to process it as needed to provide the features you use. See our <a href="privacy.html">Privacy Policy</a> for details.</p>
+      </section>
+      <section class="card">
+        <h2>Career guidance and AI features</h2>
+        <p>RoleReady provides tools to explore roles, assess skills, and plan learning. Job listings, AI-generated suggestions, and role-fit scores can be incomplete or inaccurate. Review them before relying on them. Using RoleReady does not guarantee an interview, offer, or employment.</p>
+      </section>
+      <section class="card sky">
+        <h2>RoleReady Basic on iOS</h2>
+        <p>The auto-renewing monthly subscription unlocks <strong>Skill Passport</strong> on iOS. The US price is <strong>US$4.99 per month</strong>. Your App Store shows the price for your region before you confirm.</p>
+        <p>Apple charges your Apple Account at confirmation. The subscription renews monthly unless you cancel at least 24 hours before the current period ends. You can manage or cancel under <strong>iPhone Settings → your name → Subscriptions</strong> or online through Apple.</p>
+        <p>To regain access to an active subscription, open <strong>Passport → Restore Purchases</strong> using the Apple Account that purchased it. Deleting RoleReady or your RoleReady account does not cancel Apple billing.</p>
+        <p><a href="https://support.apple.com/en-us/118428">Manage Apple subscriptions</a> · <a href="https://reportaproblem.apple.com/">Request a refund from Apple</a></p>
+      </section>
+      <section class="card">
+        <h2>App license and consumer rights</h2>
+        <p>For the iOS app, <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple’s Standard EULA</a> applies to the app license unless a custom license is provided through the App Store. These service terms describe your use of the RoleReady service. Your applicable consumer rights still apply.</p>
+      </section>
+      <section class="card">
+        <h2>Contact and updates</h2>
+        <p>We post updates to these terms on this page. Questions about RoleReady can go to <a href="mailto:zehninfo@zehnai.org">zehninfo@zehnai.org</a> or <a href="support.html">RoleReady Support</a>.</p>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>RoleReady by ZehnAI</span>
+      <nav aria-label="Footer navigation">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html" aria-current="page">Terms</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
